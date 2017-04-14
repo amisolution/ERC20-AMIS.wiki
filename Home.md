@@ -1,0 +1,54 @@
+# Welcome to the https://github.com/amisolution/ERC20-AMIS/ wiki!
+
+The AMIS Asset token allows micro-trades on decentralized exchanges such as:
+
+## 1. Cryptoderivatives.market/tokens/AMIS [1]
+An AMIS Market Makers can trigger an Ethereum smart contract to buy and/or sell ERC20-compliant digital assets for ethers
+Market Takers can execute an transaction against the Maker's contract to buy or sell the digital assets in exchange for in one atomic transaction.
+These exchange contracts are decentralised as they execute on the winning miner's node, and then get executed on each node of the 5800+ computers running the Ethereum network.
+
+These exchange contracts are trustless as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed. You don't have to trust any third parties with your tokens or ethers.
+
+## 2. Etherdelta.github.io/#AMIS-ETH [2]
+
+An AMIS market maker can decide to buy and/or sell ERC20-compliant digital assets for ethers or cross trade one of the supported asset tested during the pre-launch phase of the decentralized ATF [Asset Traded Fund] that AMIS offers. 
+With the latest AMIS contract deployment, AMIS token holders can perform micro-trades on a wide range of asset and get substantial total return as NPV, dividends and capital gain increases.
+
+List of cross trading pairs supported by AMIS contract on Mainnet and tested on etherdelta exchange are:
+* AMIS-ETH
+* AMIS-1ST
+* AMIS-ARC
+* AMIS-ICN
+* AMIS-PLU
+* AMIS-MLN
+* AMIS-REP
+* AMIS-TIME
+* AMIS-SWT
+
+## 3. Bug Bounty
+TBD
+
+## 4. AMIS Arbitrage Exchange
+In dev
+
+## History
+
+See History for previous deployments.
+
+### Activity completion:
+* Completed - Security Testing and auditing (AMISv1 contract 0xdF36EBfFa7AB074a13e665daBC34ef4b42e59D75).
+* Completed - AMISv2 contract released (https://etherscan.io/token/0x949bEd886c739f1A3273629b3320db0C5024c719)
+* Completed - Cross-pair trading UI/UX testing on etherdelta [AMIS-1ST AMIS-PLU AMIS-TIME AMIS-ICN AMIS-REP AMIS-MLN]
+* Completed - Deploy AMIS contracts to cryptoderivatives exchange @ https://cryptoderivatives.market/tokens/AMIS
+* Completed - Cryptocompare AMIS Coin Listing @ https://www.cryptocompare.com/coins/amis/overview/ETH
+
+### Near-term/mid-term outstanding activity:
+* In Progress - Coinmarketcap AMIS asset listing requested.
+* In Progress - MIST/MEW/Metamask exchanges (cryptoderivatives and etherdelta) interaction/integration with AMIS contract
+* In Progress - Ongoing improvements to site (design&content), graphics, logos, media content and project description write-up.
+* In Dev - One stop shop & trade platform build with decentralized arbitrage exchange feature
+* TBR - PR Announcement of Bug Bounty, Translations bounties, Twitter PR campaign, Bitcointalk status update.
+
+# Note Ref:
+* [1] https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens
+* [2] https://github.com/etherdelta/etherdelta.github.io and https://www.reddit.com/r/ethereum/comments/63gee4/decentralized_exchanges_key_differences/
