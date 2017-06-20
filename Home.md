@@ -9,30 +9,39 @@ These exchange contracts are decentralised as they execute on the winning miner'
 
 These exchange contracts are trustless as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed. You don't have to trust any third parties with your tokens or ethers.
 
-## 2. Etherdelta.github.io/#AMIS-ETH [2]
+## 2. Etherdelta.github.io/#AMIS-ETH changed to Etherdelta.github.io/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
 
 An AMIS market maker can decide to buy and/or sell ERC20-compliant digital assets for ethers or cross trade one of the supported asset tested during the pre-launch phase of the decentralized ATF [Asset Traded Fund] that AMIS offers. 
 With the latest AMIS contract deployment, AMIS token holders can perform micro-trades on a wide range of asset and get substantial total return as NPV, dividends and capital gain increases.
 
-List of cross trading pairs supported by AMIS contract on Mainnet and tested on etherdelta exchange are:
-* AMIS-ETH
-* AMIS-1ST
-* AMIS-ARC
-* AMIS-ICN
-* AMIS-PLU
-* AMIS-MLN
-* AMIS-REP
-* AMIS-TIME
-* AMIS-SWT
+List of cross trading pairs supported by AMIS contract on Mainnet and tested on etherdelta and decentrex exchanges are:
+* AMIS-ETH transitioned to 0x949bed886c739f1a3273629b3320db0c5024c719-ETH
+* AMIS-1ST      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-1ST
+* AMIS-ARC      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-ARC
+* AMIS-ICN      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-ICN
+* AMIS-PLU      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-PLU
+* AMIS-MLN      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-MLN
+* AMIS-REP      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-REP
+* AMIS-TIME      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-TIME
+* AMIS-SWT      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-SWT
+* AMIS-GNO      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-GNO
+* AMIS-VERI      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-VERI
+* AMIS-BAT      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BAT
+* AMIS-BCAP      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BCAP
+* AMIS-XAUR      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-XAUR
 
-## 3. Etherdelta.github.io/#AMIS-ETH [2]
+
+## 3. decentrex.com/#AMIS-ETH [4]
+Trading AMIS on decentrex is as easy as doing it over etherdelta; same operational principles applied
+=> https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
+
 ## 4. Bug Bounty
 TBD
 
 ## 5. AMIS Arbitrage Exchange
 In dev
 
-## 6. History
+## 6. Change History log
 
 See History for previous deployments.
 
