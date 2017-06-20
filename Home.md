@@ -1,4 +1,4 @@
-# Welcome to the https://github.com/amisolution/ERC20-AMIS/ wiki!
+# Welcome to the https://github.com/amisolution/ERC20-AMIS/wiki !
 
 The AMIS Asset token allows micro-trades on decentralized exchanges such as:
 
@@ -35,8 +35,7 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 Trading AMIS on decentrex is as easy as doing it over etherdelta; same operational principles applied
 => https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
 
-## 4. Bug Bounty
-TBD
+## 4. Whitepaper [5]
 
 ## 5. AMIS Arbitrage Exchange
 In dev
@@ -54,7 +53,6 @@ See History for previous deployments.
 * Completed - Coinmarketcap AMIS asset listing live since 21st Apr 2017.
 * Completed - Coinmarketcap AMIS asset now listed on 3 decentralized exchanges (19 Jun 2017) 
 
-
 ### Near-term/mid-term outstanding activity:
 * In Progress - UI build for smart contract interaction with maker dao oasisdex.com.
 * In Progress - MIST/MEW/Metamask exchanges (cryptoderivatives and etherdelta) interaction/integration with AMIS contract
@@ -70,3 +68,4 @@ See History for previous deployments.
   https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
   https://cryptoderivatives.market/token/AMIS
   https://etherdelta.github.io/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
+* [5] Whitepaper reference https://github.com/amisolution/ERC20-AMIS
