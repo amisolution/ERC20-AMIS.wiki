@@ -25,13 +25,14 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 * AMIS-TIME
 * AMIS-SWT
 
-## 3. Bug Bounty
+## 3. Etherdelta.github.io/#AMIS-ETH [2]
+## 4. Bug Bounty
 TBD
 
-## 4. AMIS Arbitrage Exchange
+## 5. AMIS Arbitrage Exchange
 In dev
 
-## History
+## 6. History
 
 See History for previous deployments.
 
@@ -41,14 +42,22 @@ See History for previous deployments.
 * Completed - Cross-pair trading UI/UX testing on etherdelta [AMIS-1ST AMIS-PLU AMIS-TIME AMIS-ICN AMIS-REP AMIS-MLN]
 * Completed - Deploy AMIS contracts to cryptoderivatives exchange @ https://cryptoderivatives.market/tokens/AMIS
 * Completed - Cryptocompare AMIS Coin Listing @ https://www.cryptocompare.com/coins/amis/overview/ETH
+* Completed - Coinmarketcap AMIS asset listing live since 21st Apr 2017.
+* Completed - Coinmarketcap AMIS asset now listed on 3 decentralized exchanges (19 Jun 2017) 
+
 
 ### Near-term/mid-term outstanding activity:
-* In Progress - Coinmarketcap AMIS asset listing requested.
+* In Progress - UI build for smart contract interaction with maker dao oasisdex.com.
 * In Progress - MIST/MEW/Metamask exchanges (cryptoderivatives and etherdelta) interaction/integration with AMIS contract
 * In Progress - Ongoing improvements to site (design&content), graphics, logos, media content and project description write-up.
 * In Dev - One stop shop & trade platform build with decentralized arbitrage exchange feature
-* TBR - PR Announcement of Bug Bounty, Translations bounties, Twitter PR campaign, Bitcointalk status update.
+* TBR - PR Announcement of Bug Bounties, CSAT bounties, Translations bounties, Twitter PR campaign, Bitcointalk status update.
 
 # Note Ref:
 * [1] https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens
 * [2] https://github.com/etherdelta/etherdelta.github.io and https://www.reddit.com/r/ethereum/comments/63gee4/decentralized_exchanges_key_differences/
+* [3] https://coinmarketcap.com/assets/amis/#markets
+* [4] List of decentralized exchanges delivering AMIS trading capabilities: 
+  https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
+  https://cryptoderivatives.market/token/AMIS
+  https://etherdelta.github.io/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
