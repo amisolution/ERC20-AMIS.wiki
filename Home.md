@@ -9,7 +9,7 @@ These exchange contracts are decentralised as they execute on the winning miner'
 
 These exchange contracts are trustless as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed. You don't have to trust any third parties with your tokens or ethers.
 
-## 2. Etherdelta.github.io/#AMIS-ETH changed to Etherdelta.github.io/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
+## 2. Etherdelta.github.io/#AMIS-ETH changed to Etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
 
 An AMIS market maker can decide to buy and/or sell ERC20-compliant digital assets for ethers or cross trade one of the supported asset tested during the pre-launch phase of the decentralized ATF [Asset Traded Fund] that AMIS offers. 
 With the latest AMIS contract deployment, AMIS token holders can perform micro-trades on a wide range of asset and get substantial total return as NPV, dividends and capital gain increases.
