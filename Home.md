@@ -52,7 +52,7 @@ See History for previous deployments.
 * Completed - Cryptocompare AMIS Coin Listing @ https://www.cryptocompare.com/coins/amis/overview/ETH
 * Completed - Coinmarketcap AMIS asset listing live since 21st Apr 2017.
 * Completed - Coinmarketcap AMIS asset now listed on 3 decentralized exchanges (19 Jun 2017) 
-* Completed - AMIS MEW MyEtherWallet integration complete - https://github.com/kvhnuke/etherwallet/pull/1043
+* Completed - AMIS MEW MyEtherWallet v3.10.3.7 integration complete - https://github.com/kvhnuke/etherwallet/pull/1043
 
 ### Near-term/mid-term outstanding activity:
 * In Progress - UI build for smart contract interaction with maker dao oasisdex.com.
