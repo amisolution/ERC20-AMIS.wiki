@@ -56,7 +56,7 @@ See History for previous deployments.
 
 ### Near-term/mid-term outstanding activity:
 * In Progress - UI build for smart contract interaction with maker dao oasisdex.com.
-* In Progress - MIST/Metamask exchanges (cryptoderivatives and etherdelta) interaction/integration with AMIS contract
+* In Progress - Cryptocompare API update following etherdelta dns change) interaction/integration with AMIS contract
 * In Progress - Ongoing improvements to site (design & content), graphics, logos, media content and project description write-up.
 * In Dev - One stop shop & trade platform build with decentralized arbitrage exchange feature
 * TBR - PR Announcement of Bug Bounties, CSAT bounties, Translations bounties, Twitter PR campaign, Bitcointalk status update.
