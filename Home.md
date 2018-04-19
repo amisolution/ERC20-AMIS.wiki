@@ -35,12 +35,16 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 Trading AMIS on decentrex is as easy as doing it over etherdelta; same operational principles applied
 => https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
 
-## 4. Whitepaper [5]
+## 4. decentrex.com/#AMIS-ETH [4]
+Trading AMIS on decentrex is as easy as doing it over etherdelta; same operational principles applied
+=> https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
 
-## 5. AMIS Arbitrage Exchange
+## 5. Whitepaper [5]
+
+## 6. AMIS Arbitrage Exchange
 In dev
 
-## 6. Change History log
+## 7. Change History log
 
 See History for previous deployments.
 
@@ -62,11 +66,20 @@ See History for previous deployments.
 * TBR - PR Announcement of Bug Bounties, CSAT bounties, Translations bounties, Twitter PR campaign, Bitcointalk status update.
 
 # Note Ref:
+
 * [1] https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens
+
 * [2] https://github.com/etherdelta/etherdelta.github.io and https://www.reddit.com/r/ethereum/comments/63gee4/decentralized_exchanges_key_differences/
-* [3] https://coinmarketcap.com/assets/amis/#markets
-* [4] List of decentralized exchanges delivering AMIS trading capabilities: 
-  https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
+
+* [3] https://coinmarketcap.com/currencies/amis/
+
+* [4] List of decentralized exchanges delivering AMIS trading capabilities:
+  https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH 
   https://cryptoderivatives.market/token/AMIS
-  https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
+  https://dubiex.com/AMIS/ETH
+
+  Inactive AMIS ERC20 decentralized exchanges:
+  https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to decentrex.github.io
+  https://idex.market/eth/amis
+  
 * [5] Whitepaper reference https://github.com/amisolution/ERC20-AMIS
