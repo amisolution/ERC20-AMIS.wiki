@@ -9,7 +9,7 @@ These exchange contracts are decentralised as they execute on the winning miner'
 
 These exchange contracts are trustless as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed. You don't have to trust any third parties with your tokens or ethers.
 
-## 2. Etherdelta.github.io/#AMIS-ETH changed to Etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
+## 2. Etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH changed to https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
 
 An AMIS market maker can decide to buy and/or sell ERC20-compliant digital assets for ethers or cross trade one of the supported asset tested during the pre-launch phase of the decentralized ATF [Asset Traded Fund] that AMIS offers. 
 With the latest AMIS contract deployment, AMIS token holders can perform micro-trades on a wide range of asset and get substantial total return as NPV, dividends and capital gain increases.
@@ -29,15 +29,15 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 * AMIS-BAT      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BAT
 * AMIS-BCAP      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BCAP
 * AMIS-XAUR      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-XAUR
+...
 
+## 3. cryptoderivatives.market/token/AMIS [4]
+Trading AMIS on Cryptoderivatives is as easy as doing it over forkdelta;
+=> https://cryptoderivatives.market/token/AMIS
 
-## 3. decentrex.com/#AMIS-ETH [4]
-Trading AMIS on decentrex is as easy as doing it over etherdelta; same operational principles applied
-=> https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
-
-## 4. decentrex.com/#AMIS-ETH [4]
-Trading AMIS on decentrex is as easy as doing it over etherdelta; same operational principles applied
-=> https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH
+## 4. dubiex.com/AMIS/ETH [4]
+Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same operational principles applied
+=> https://dubiex.com/AMIS/ETH
 
 ## 5. Whitepaper [5]
 
@@ -59,8 +59,8 @@ See History for previous deployments.
 * Completed - AMIS MEW MyEtherWallet v3.10.3.7 integration complete - https://github.com/kvhnuke/etherwallet/pull/1043
 
 ### Near-term/mid-term outstanding activity:
-* In Progress - UI build for smart contract interaction with maker dao oasisdex.com.
-* In Progress - Cryptocompare API update following etherdelta dns change) interaction/integration with AMIS contract
+* In Progress - UI/UX testing for smart contract interaction with maker dao oasisdex.com.
+* In Progress - Notify and resubmit coinmarketcap AMIS token integration details.
 * In Progress - Ongoing improvements to site (design & content), graphics, logos, media content and project description write-up.
 * In Dev - One stop shop & trade platform build with decentralized arbitrage exchange feature
 * TBR - PR Announcement of Bug Bounties, CSAT bounties, Translations bounties, Twitter PR campaign, Bitcointalk status update.
