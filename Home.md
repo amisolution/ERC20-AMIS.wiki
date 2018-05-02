@@ -18,8 +18,11 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 * AMIS-ETH transitioned to 0x949bed886c739f1a3273629b3320db0c5024c719-ETH
 * AMIS-1ST      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-1ST
 * AMIS-ARC      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-ARC
+* AMIS-DAI      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-DAI
+* AMIS-DGD      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-DGD
 * AMIS-ICN      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-ICN
 * AMIS-PLU      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-PLU
+* AMIS-MKR      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-MKR
 * AMIS-MLN      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-MLN
 * AMIS-REP      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-REP
 * AMIS-TIME      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-TIME
@@ -31,13 +34,13 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 * AMIS-XAUR      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-XAUR
 ...
 
-## 3. cryptoderivatives.market/token/AMIS [4]
-Trading AMIS on Cryptoderivatives is as easy as doing it over forkdelta;
-=> https://cryptoderivatives.market/token/AMIS
+## 3. Token Store [4]
+Trading AMIS on Token.Store is as easy as doing it over forkdelta;
+=> https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719
 
 ## 4. dubiex.com/AMIS/ETH [4]
 Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same operational principles applied
-=> https://dubiex.com/AMIS/ETH
+=> https://dubiex.com/0x949bed886c739f1a3273629b3320db0c5024c719/ETH or https://dubiex.com/AMIS/ETH
 
 ## 5. Whitepaper [5]
 
@@ -57,6 +60,7 @@ See History for previous deployments.
 * Completed - Coinmarketcap AMIS asset listing live since 21st Apr 2017.
 * Completed - Coinmarketcap AMIS asset now listed on 3 decentralized exchanges (19 Jun 2017) 
 * Completed - AMIS MEW MyEtherWallet v3.10.3.7 integration complete - https://github.com/kvhnuke/etherwallet/pull/1043
+* Completed - AMIS ERC20 Tokens now on token.store and Dubiex decentralized exchanges.
 
 ### Near-term/mid-term outstanding activity:
 * In Progress - UI/UX testing for smart contract interaction with maker dao oasisdex.com.
@@ -77,6 +81,7 @@ See History for previous deployments.
   https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH 
   https://cryptoderivatives.market/token/AMIS
   https://dubiex.com/AMIS/ETH
+  https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719
 
   Inactive AMIS ERC20 decentralized exchanges:
   https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to decentrex.github.io
