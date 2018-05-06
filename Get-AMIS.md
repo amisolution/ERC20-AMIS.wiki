@@ -35,19 +35,25 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 ...
 
 ## 3. Token Store [4]
-Trading AMIS on Token.Store is as easy as doing it over forkdelta;
+Trading AMIS on Token.Store is as easy as doing it over forkdelta; the UI and UX despite no graphics suits AMIS.
 => https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719
 
-## 4. dubiex.com/AMIS/ETH [4]
+## 4. dubiex [4]
 Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same operational principles applied
 => https://dubiex.com/0x949bed886c739f1a3273629b3320db0c5024c719/ETH or https://dubiex.com/AMIS/ETH
 
-## 5. Whitepaper [5]
+## 5. Bamboorelay [5]
+https://bamboorelay.com/trade/AMIS-WETH
 
-## 6. AMIS Arbitrage Exchange
+## 6. Instex [6]
+https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH
+
+## 7. Whitepaper [7]
+
+## 8. AMIS Arbitrage Exchange
 In dev
 
-## 7. Change History log
+## 9. Change History log
 
 See History for previous deployments.
 
@@ -61,6 +67,7 @@ See History for previous deployments.
 * Completed - Coinmarketcap AMIS asset now listed on 3 decentralized exchanges (19 Jun 2017) 
 * Completed - AMIS MEW MyEtherWallet v3.10.3.7 integration complete - https://github.com/kvhnuke/etherwallet/pull/1043
 * Completed - AMIS ERC20 Tokens now on token.store and Dubiex decentralized exchanges.
+* Completed - AMIS ERC20 Tokens now on Bamboorelay and Instex
 
 ### Near-term/mid-term outstanding activity:
 * In Progress - UI/UX testing for smart contract interaction with maker dao oasisdex.com.
@@ -82,6 +89,8 @@ See History for previous deployments.
   https://cryptoderivatives.market/token/AMIS
   https://dubiex.com/AMIS/ETH
   https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719
+  https://bamboorelay.com/trade/AMIS-WETH
+  https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH
 
   Inactive AMIS ERC20 decentralized exchanges:
   https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to decentrex.github.io
