@@ -42,13 +42,15 @@ Trading AMIS on Token.Store is as easy as doing it over forkdelta; the UI and UX
 Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same operational principles applied
 => https://dubiex.com/0x949bed886c739f1a3273629b3320db0c5024c719/ETH or https://dubiex.com/AMIS/ETH
 
-## 5. Bamboorelay [5]
-https://bamboorelay.com/trade/AMIS-WETH
+## 5. Bamboorelay [4]
+Trading AMIS on Bamboorelay is as easy as doing it over forkdelta or IDEX; same operational principles applied
+=> https://bamboorelay.com/trade/AMIS-WETH
 
-## 6. Instex [6]
-https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH
+## 6. Instex [4]
+Trading AMIS on Instex is as easy as doing it over forkdelta or IDEX; same operational principles applied
+=> https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH
 
-## 7. Whitepaper [7]
+## 7. Whitepaper [5]
 
 ## 8. AMIS Arbitrage Exchange
 In dev
