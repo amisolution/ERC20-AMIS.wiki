@@ -81,6 +81,7 @@ See History for previous deployments.
 * Completed - AMIS ERC20 Tokens now listed on Ethen Market and Token Jar
 
 ### Near-term/mid-term outstanding activity:
+* In Progress - New DEX testing: https://app.dexy.exchange/#/exchange/AMIS 
 * In Progress - UI/UX testing for smart contract interaction with maker dao oasisdex.com.
 * In Progress - Notify and resubmit coinmarketcap AMIS token integration details.
 * In Progress - Ongoing improvements to site (design & content), graphics, logos, media content and project description write-up.
