@@ -43,12 +43,20 @@ Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same opera
 => https://dubiex.com/0x949bed886c739f1a3273629b3320db0c5024c719/ETH or https://dubiex.com/AMIS/ETH
 
 ## 5. Bamboorelay [4]
-Trading AMIS on Bamboorelay is as easy as doing it over forkdelta or IDEX; same operational principles applied
+Trading AMIS on 0x relay Bamboorelay is as easy as doing it over DDEX; same operational principles applied
 => https://bamboorelay.com/trade/AMIS-WETH
 
 ## 6. Instex [4]
 Trading AMIS on Instex is as easy as doing it over forkdelta or IDEX; same operational principles applied
 => https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH
+
+## 7. Token Jar [4]
+Trading AMIS on 0x relay Token Jar is as easy as doing it over DDEX, Radar relay or Paradex; same operational principles applied
+=> https://tokenjar.io
+
+## 8. Ethen Market [4]
+Trading AMIS on Token Jar is as easy as doing it over forkdelta or IDEX
+=> https://ethen.market/949bed886c739f1a3273629b3320db0c5024c719
 
 ## 7. Whitepaper [5]
 
@@ -70,6 +78,7 @@ See History for previous deployments.
 * Completed - AMIS MEW MyEtherWallet v3.10.3.7 integration complete - https://github.com/kvhnuke/etherwallet/pull/1043
 * Completed - AMIS ERC20 Tokens now on token.store and Dubiex decentralized exchanges.
 * Completed - AMIS ERC20 Tokens now on Bamboorelay and Instex
+* Completed - AMIS ERC20 Tokens now listed on Ethen Market and Token Jar
 
 ### Near-term/mid-term outstanding activity:
 * In Progress - UI/UX testing for smart contract interaction with maker dao oasisdex.com.
@@ -87,13 +96,15 @@ See History for previous deployments.
 * [3] https://coinmarketcap.com/currencies/amis/
 
 * [4] List of decentralized exchanges delivering AMIS trading capabilities:
-. https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH 
-. https://cryptoderivatives.market/token/AMIS
-. https://dubiex.com/AMIS/ETH
-. https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719
-. https://bamboorelay.com/trade/AMIS-WETH
-. https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH
-. https://ethex.market/#0x949bed886c739f1a3273629b3320db0c5024c719
+* [Bamboo relay](https://bamboorelay.com/trade/AMIS-WETH)
+* [Cryptoderivatives market](https://cryptoderivatives.market/token/AMIS)
+* [Dubiex](https://dubiex.com/AMIS/ETH)
+* [Ethen Market](https://ethen.market/949bed886c739f1a3273629b3320db0c5024c719)
+* [EtherDelta](https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
+* [Forkdelta](https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
+* [Instex](https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH)
+* [Token Jar](https://tokenjar.io/)
+* [Token Store](https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719)
 
   Inactive AMIS ERC20 decentralized exchanges:
   https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to decentrex.github.io
