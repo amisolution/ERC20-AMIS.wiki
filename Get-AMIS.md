@@ -97,6 +97,7 @@ See History for previous deployments.
 * [3] https://coinmarketcap.com/currencies/amis/
 
 * [4] List of decentralized exchanges delivering AMIS trading capabilities:
+* [AmisDex](https://ami-solution.github.io/amisdex/) **New** *in beta*
 * [Bamboo relay](https://bamboorelay.com/trade/AMIS-WETH)
 * [Cryptoderivatives market](https://cryptoderivatives.market/token/AMIS)
 * [Dubiex](https://dubiex.com/AMIS/ETH)
@@ -104,8 +105,11 @@ See History for previous deployments.
 * [EtherDelta](https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
 * [Forkdelta](https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
 * [Instex](https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH)
-* [Token Jar](https://tokenjar.io/)
+* [Token Jar](https://tokenjar.io/amis)
 * [Token Store](https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719)
+* [OpenLedger](https://openledger.io/market/OPENAMIS_BTS?r=openledger-wallet-amis)
+* [Waves](https://waves.com/market/AMIS_WAVES)
+* market/OPENAMIS_BTS
 
   Inactive AMIS ERC20 decentralized exchanges:
   https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to decentrex.github.io
