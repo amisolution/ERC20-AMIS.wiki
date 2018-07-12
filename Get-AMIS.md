@@ -79,6 +79,10 @@ See History for previous deployments.
 * Completed - AMIS ERC20 Tokens now on token.store and Dubiex decentralized exchanges.
 * Completed - AMIS ERC20 Tokens now on Bamboorelay and Instex
 * Completed - AMIS ERC20 Tokens now listed on Ethen Market and Token Jar
+* Completed - OPENAMIS asset now listed on Bitshares / Openledger DLT at 1:1 - 100000 issued with 8 decimals -
+* Completed - AMIS asset now listed on Waves DLT at 1:1 - 10000 issued with 8 decimals -
+* On going  - Adjust ERC20 AMIS circulating supply by burning 110000 AMIS ERC20 tokens. 10000 already burnt with this txs id => https://etherscan.io/tx/0xf1d38e00b919edf9e825a097af4d065f617b23eb337912b2ee45086601aa0141
+
 
 ### Near-term/mid-term outstanding activity:
 * In Progress - New DEX testing: https://app.dexy.exchange/#/exchange/AMIS 
@@ -97,6 +101,7 @@ See History for previous deployments.
 * [3] https://coinmarketcap.com/currencies/amis/
 
 * [4] List of decentralized exchanges delivering AMIS trading capabilities:
+* [Amis Delta](https://amisdelta.github.io/amis-delta/site) **New** *in beta*
 * [AmisDex](https://ami-solution.github.io/amisdex/) **New** *in beta*
 * [Bamboo relay](https://bamboorelay.com/trade/AMIS-WETH)
 * [Cryptoderivatives market](https://cryptoderivatives.market/token/AMIS)
