@@ -52,7 +52,7 @@ Trading AMIS on Instex is as easy as doing it over forkdelta or IDEX; same opera
 
 ## 7. Token Jar [4]
 Trading AMIS on 0x relay Token Jar is as easy as doing it over DDEX, Radar relay or Paradex; same operational principles applied
-=> https://tokenjar.io
+=> https://tokenjar.io/amis
 
 ## 8. Ethen Market [4]
 Trading AMIS on Token Jar is as easy as doing it over forkdelta or IDEX
@@ -101,19 +101,19 @@ See History for previous deployments.
 * [3] https://coinmarketcap.com/currencies/amis/
 
 * [4] List of decentralized exchanges delivering AMIS trading capabilities:
-* [Amis Delta](https://amisdelta.github.io/amis-delta/site) **New** *in beta*
+* [Amis Delta: https://amisdelta.github.io/amis-delta/site](https://amisdelta.github.io/amis-delta/site) **New** *in beta*
 * [AmisDex](https://ami-solution.github.io/amisdex/) **New** *in beta*
-* [Bamboo relay](https://bamboorelay.com/trade/AMIS-WETH)
-* [Cryptoderivatives market](https://cryptoderivatives.market/token/AMIS)
-* [Dubiex](https://dubiex.com/AMIS/ETH)
+* [Bamboo relay: https://bamboorelay.com/trade/AMIS-WETH](https://bamboorelay.com/trade/AMIS-WETH)
+* [Cryptoderivatives market: https://cryptoderivatives.market/token/AMIS](https://cryptoderivatives.market/token/AMIS)
+* [Dubiex: https://dubiex.com/AMIS/ETH](https://dubiex.com/AMIS/ETH)
 * [Ethen Market](https://ethen.market/949bed886c739f1a3273629b3320db0c5024c719)
-* [EtherDelta](https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
-* [Forkdelta](https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
+* [EtherDelta: https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH](https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
+* [Forkdelta: https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH](https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
 * [Instex](https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH)
-* [Token Jar](https://tokenjar.io/amis)
-* [Token Store](https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719)
-* [OpenLedger](https://openledger.io/market/OPENAMIS_BTS?r=openledger-wallet-amis)
-* [Waves](https://waves.com/market/AMIS_WAVES)
+* [Token Jar: https://tokenjar.io/amis](https://tokenjar.io/amis)
+* [Token Store: https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719](https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719)
+* [OpenLedger: https://openledger.io/market/OPENAMIS_BTS](https://openledger.io/market/OPENAMIS_BTS?r=openledger-wallet-amis)
+* [Waves: https://waves.com/market/AMIS_WAVES](https://waves.com/market/AMIS_WAVES)
 * market/OPENAMIS_BTS
 
   Inactive AMIS ERC20 decentralized exchanges:
