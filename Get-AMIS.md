@@ -12,8 +12,9 @@ These exchange contracts are decentralised as they execute on the winning miner'
 
 These exchange contracts are trustless as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed. You don't have to trust any third parties with your tokens or ethers.
 
-## 2. forkdelta.app/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
+## 3. forkdelta.app/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
 
+[Official AMIS link on Forkdelta](forkdelta.app/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
 Forkdelta uses its own api which explains price variation for bid/ask rest orders residing in ed's orderbook.
 An AMIS market maker can decide to buy and/or sell ERC20-compliant digital assets for ethers or cross trade one of the supported asset tested during the pre-launch phase of the decentralized ATF [Asset Traded Fund] that AMIS offers. 
 With the latest AMIS contract deployment, AMIS token holders can perform micro-trades on a wide range of asset and get substantial total return as NPV, dividends and capital gain increases.
@@ -36,10 +37,12 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 * AMIS-BAT      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BAT
 * AMIS-BCAP      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BCAP
 * AMIS-XAUR      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-XAUR
-our experimental project aims at providing what ed used to offer for cross pair trading, stay tuned ...
-Amis Delta Dex Experimental Developments
 
-- [https://amis-deltadex.github.io/etherdelta/](https://amis-deltadex.github.io/etherdelta/)
+## 4. Our experimental projects aims at providing what ed used to offer for cross pair trading
+
+### 4.1 Amis Delta Dex Experimental Developments
+
+- [Allows cross pair trading https://amis-deltadex.github.io/etherdelta/](https://amis-deltadex.github.io/etherdelta/)
 - [https://amisdex.github.io/index/](https://amisdex.github.io/index/)
 - [https://delta-dex.github.io/deltadex/](https://delta-dex.github.io/deltadex/)
 - [https://amis-delta.github.io/amisdelta/site/](https://amis-delta.github.io/amisdelta/site/)
@@ -49,42 +52,42 @@ Amis Delta Dex Experimental Developments
 - [smartdex 0x relay](https://amis-erc20.github.io/smartdex/)
 - [0x relay with KYC/AML](https://amis-erc20.github.io/ERC20-Exchange-based-on-0x/public/)
 - [0x relay dex](https://amis-erc20.github.io/dex/)
-- [Ether Dex exchange on testnet https://ether-dex.github.io/edx/?network=testnet/](https://ether-dex.github.io/edx/?network=testnet/)
+- [Ether Dex cross pair trading exchange on testnet https://ether-dex.github.io/edx/?network=testnet/](https://ether-dex.github.io/edx/?network=testnet/)
 
-## 3. Token Store [4]
+## 5. Token Store [4]
 Trading AMIS on Token.Store is as easy as doing it over forkdelta; the UI and UX despite no graphics suits AMIS.
 => https://token.store/trade/0x949bed886c739f1a3273629b3320db0c5024c719
 
-## 4. dubiex [4]
+## 6. dubiex [4]
 Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same operational principles applied
 => https://dubiex.com/0x949bed886c739f1a3273629b3320db0c5024c719/ETH or https://dubiex.com/AMIS/ETH
 
-## 5. Bamboorelay [4]
+## 7. Bamboorelay [4]
 Trading AMIS on 0x relay Bamboorelay is as easy as doing it over DDEX; same operational principles applied
 => https://bamboorelay.com/trade/AMIS-WETH
 
-## 6. Instex [4]
+## 8. Instex [4]
 Trading AMIS on Instex is as easy as doing it over forkdelta or IDEX; same operational principles applied
 => https://app.instex.io/0x949bed886c739f1a3273629b3320db0c5024c719-WETH
 
-## 7. Token Jar [4]
+## 9. Token Jar [4]
 Trading AMIS on 0x relay Token Jar is as easy as doing it over DDEX, Radar relay or Paradex; same operational principles applied
 => https://tokenjar.io/amis
 
-## 8. Ethen Market [4]
+## 10. Ethen Market [4]
 Trading AMIS on Token Jar is as easy as doing it over forkdelta or IDEX
 => https://ethen.market/949bed886c739f1a3273629b3320db0c5024c719
 
-## 7. Whitepaper [5]
+## 11. Whitepaper [5]
 
-## 8. AMIS Arbitrage Exchange
+## 12. AMIS Arbitrage Exchange
 In dev
 
-## 9. Change History log
+## 13. Change History log
 
 See History for previous deployments.
 
-### Activity completion:
+### 13.1 Activity completion:
 * Completed - Security Testing and auditing (AMISv1 contract 0xdF36EBfFa7AB074a13e665daBC34ef4b42e59D75).
 * Completed - AMISv2 contract released (https://etherscan.io/token/0x949bEd886c739f1A3273629b3320db0C5024c719)
 * Completed - Cross-pair trading UI/UX testing on etherdelta [AMIS-1ST AMIS-PLU AMIS-TIME AMIS-ICN AMIS-REP AMIS-MLN]
@@ -98,10 +101,11 @@ See History for previous deployments.
 * Completed - AMIS ERC20 Tokens now listed on Ethen Market and Token Jar
 * Completed - OPENAMIS asset now listed on Bitshares / Openledger DLT at 1:1 - 100000 issued with 8 decimals -
 * Completed - AMIS asset now listed on Waves DLT at 1:1 - 10000 issued with 8 decimals -
+* Completed - [TrustWallet AMIS integration completed](https://github.com/TrustWallet/trust-api/commit/65cec408b22bec82d17260a628a851c7e7afb840)
 * On going  - Adjust ERC20 AMIS circulating supply by burning 110000 AMIS ERC20 tokens. 10000 already burnt with this txs id => https://etherscan.io/tx/0xf1d38e00b919edf9e825a097af4d065f617b23eb337912b2ee45086601aa0141
 
 
-### Near-term/mid-term outstanding activity:
+### 13.2 Near-term/mid-term outstanding activity:
 * In Progress - New DEX testing: https://app.dexy.exchange/#/exchange/AMIS 
 * In Progress - UI/UX testing for smart contract interaction with maker dao oasisdex.com.
 * In Progress - Notify and resubmit coinmarketcap AMIS token integration details.
@@ -133,7 +137,8 @@ See History for previous deployments.
 * [Waves: https://waves.com/market/AMIS_WAVES](https://waves.com/market/AMIS_WAVES)
 * market/OPENAMIS_BTS
 
-  Inactive AMIS ERC20 decentralized exchanges:
+  ### Inactive AMIS ERC20 decentralized exchanges:
+
   https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to decentrex.github.io
   https://idex.market/eth/amis
   
