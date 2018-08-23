@@ -14,7 +14,7 @@ These exchange contracts are trustless as they perform an atomic swap between th
 
 ## 3. forkdelta.app/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
 
-[Official AMIS link on Forkdelta](forkdelta.app/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
+[Official AMIS link on Forkdelta](https://forkdelta.app/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
 Forkdelta uses its own api which explains price variation for bid/ask rest orders residing in ed's orderbook.
 An AMIS market maker can decide to buy and/or sell ERC20-compliant digital assets for ethers or cross trade one of the supported asset tested during the pre-launch phase of the decentralized ATF [Asset Traded Fund] that AMIS offers. 
 With the latest AMIS contract deployment, AMIS token holders can perform micro-trades on a wide range of asset and get substantial total return as NPV, dividends and capital gain increases.
@@ -64,7 +64,7 @@ Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same opera
 
 ## 7. Bamboorelay [4]
 Trading AMIS on 0x relay Bamboorelay is as easy as doing it over DDEX; same operational principles applied
-=> https://bamboorelay.com/trade/AMIS-WETH
+=> [https://bamboorelay.com/trade/AMIS-WETH](https://bamboorelay.com/trade/AMIS-WETH)
 
 ## 8. Instex [4]
 Trading AMIS on Instex is as easy as doing it over forkdelta or IDEX; same operational principles applied
@@ -72,7 +72,7 @@ Trading AMIS on Instex is as easy as doing it over forkdelta or IDEX; same opera
 
 ## 9. Token Jar [4]
 Trading AMIS on 0x relay Token Jar is as easy as doing it over DDEX, Radar relay or Paradex; same operational principles applied
-=> https://tokenjar.io/amis
+=> [https://tokenjar.io/amis](https://tokenjar.io/amis)
 
 ## 10. Ethen Market [4]
 Trading AMIS on Token Jar is as easy as doing it over forkdelta or IDEX
