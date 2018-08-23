@@ -2,15 +2,19 @@
 
 The AMIS Asset token allows micro-trades on decentralized exchanges such as:
 
-## 1. Cryptoderivatives.market/tokens/AMIS [1]
+## 1. Etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH uses api.etherdelta.com
+Currently #1 in traffic volume. Try it [here](https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
+
+## 2. Cryptoderivatives.market/tokens/AMIS [1]
 An AMIS Market Makers can trigger an Ethereum smart contract to buy and/or sell ERC20-compliant digital assets for ethers
 Market Takers can execute an transaction against the Maker's contract to buy or sell the digital assets in exchange for in one atomic transaction.
 These exchange contracts are decentralised as they execute on the winning miner's node, and then get executed on each node of the 5800+ computers running the Ethereum network.
 
 These exchange contracts are trustless as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed. You don't have to trust any third parties with your tokens or ethers.
 
-## 2. Etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH changed to https://forkdelta.github.io/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
+## 2. forkdelta.app/#!/trade/0x949bed886c739f1a3273629b3320db0c5024c719-ETH [4]
 
+Forkdelta uses its own api which explains price variation for bid/ask rest orders residing in ed's orderbook.
 An AMIS market maker can decide to buy and/or sell ERC20-compliant digital assets for ethers or cross trade one of the supported asset tested during the pre-launch phase of the decentralized ATF [Asset Traded Fund] that AMIS offers. 
 With the latest AMIS contract deployment, AMIS token holders can perform micro-trades on a wide range of asset and get substantial total return as NPV, dividends and capital gain increases.
 
@@ -32,7 +36,20 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 * AMIS-BAT      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BAT
 * AMIS-BCAP      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-BCAP
 * AMIS-XAUR      "       "  0x949bed886c739f1a3273629b3320db0c5024c719-XAUR
-...
+our experimental project aims at providing what ed used to offer for cross pair trading, stay tuned ...
+Amis Delta Dex Experimental Developments
+
+- [https://amis-deltadex.github.io/etherdelta/](https://amis-deltadex.github.io/etherdelta/)
+- [https://amisdex.github.io/index/](https://amisdex.github.io/index/)
+- [https://delta-dex.github.io/deltadex/](https://delta-dex.github.io/deltadex/)
+- [https://amis-delta.github.io/amisdelta/site/](https://amis-delta.github.io/amisdelta/site/)
+- [https://amisolution.github.io/dubiex/ui](https://amisolution.github.io/dubiex/ui/)
+- [https://amisolution.github.io/amisdeltadex/](https://amisolution.github.io/amisdeltadex/)
+- [amisdex https://ami-solution.github.io/amisdex/](https://ami-solution.github.io/amisdex/)
+- [smartdex 0x relay](https://amis-erc20.github.io/smartdex/)
+- [0x relay with KYC/AML](https://amis-erc20.github.io/ERC20-Exchange-based-on-0x/public/)
+- [0x relay dex](https://amis-erc20.github.io/dex/)
+- [Ether Dex exchange on testnet https://ether-dex.github.io/edx/?network=testnet/](https://ether-dex.github.io/edx/?network=testnet/)
 
 ## 3. Token Store [4]
 Trading AMIS on Token.Store is as easy as doing it over forkdelta; the UI and UX despite no graphics suits AMIS.
