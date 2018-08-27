@@ -102,7 +102,7 @@ See History for previous deployments.
 * Completed - OPENAMIS asset now listed on Bitshares / Openledger DLT at 1:1 - 100000 issued with 8 decimals -
 * Completed - AMIS asset now listed on Waves DLT at 1:1 - 10000 issued with 8 decimals -
 * Completed - [TrustWallet AMIS integration completed](https://github.com/TrustWallet/trust-api/commit/65cec408b22bec82d17260a628a851c7e7afb840)
-* On going  - Adjust ERC20 AMIS circulating supply by burning 110000 AMIS ERC20 tokens. 10000 already burnt with this txs id => https://etherscan.io/tx/0xf1d38e00b919edf9e825a097af4d065f617b23eb337912b2ee45086601aa0141
+* Completed  - Adjust ERC20 AMIS circulating supply by burning 110000 AMIS ERC20 tokens. 10000 already burnt with TxHash id [0xf1d38e00b919edf9e825a097af4d065f617b23eb337912b2ee45086601aa0141](https://etherscan.io/tx/0xf1d38e00b919edf9e825a097af4d065f617b23eb337912b2ee45086601aa0141) ; the second batch of 100.000 AMIS was burnt 27th Aug 2018 with this TxHash: [0xad77ceb2232528129d5234c2973d19281a5683184c009d4f5ae0328ee941f0dc](https://etherscan.io/tx/0xad77ceb2232528129d5234c2973d19281a5683184c009d4f5ae0328ee941f0dc)
 
 
 ### 13.2 Near-term/mid-term outstanding activity:
