@@ -1,6 +1,6 @@
 # Welcome to the https://github.com/amisolution/ERC20-AMIS/wiki !
 
-The AMIS Asset token allows micro-trades on decentralized exchanges such as:
+The AMIS token allows 24/24h micro-trades on decentralized exchanges such as:
 
 ## 1. Etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH uses api.etherdelta.com
 Currently #1 in traffic volume. Try it [here](https://etherdelta.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH)
@@ -40,7 +40,7 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 
 ## 4. Our experimental projects aims at providing what ed used to offer for cross pair trading
 
-### 4.1 Amis Delta Dex Experimental Developments
+### 4.1 Amis Ether Delta Dex Experimental Developments
 
 - [Allows cross pair trading https://amis-deltadex.github.io/etherdelta/](https://amis-deltadex.github.io/etherdelta/)
 - [https://amisdex.github.io/index/](https://amisdex.github.io/index/)
@@ -48,11 +48,13 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 - [https://amis-delta.github.io/amisdelta/site/](https://amis-delta.github.io/amisdelta/site/)
 - [https://amisolution.github.io/dubiex/ui](https://amisolution.github.io/dubiex/ui/)
 - [https://amisolution.github.io/amisdeltadex/](https://amisolution.github.io/amisdeltadex/)
-- [amisdex https://ami-solution.github.io/amisdex/](https://ami-solution.github.io/amisdex/)
+- [amisdex https://amis-erc20.github.io/amisdex/](https://amis-erc20.github.io/amisdex/)
 - [smartdex 0x relay](https://amis-erc20.github.io/smartdex/)
 - [0x relay with KYC/AML](https://amis-erc20.github.io/ERC20-Exchange-based-on-0x/public/)
 - [0x relay dex](https://amis-erc20.github.io/dex/)
 - [Ether Dex cross pair trading exchange on testnet https://ether-dex.github.io/edx/?network=testnet/](https://ether-dex.github.io/edx/?network=testnet/)
+- [Amis-Delta-Dax Dev](https://amis-delta-dax.glitch.me)
+- [Amis-Delta-Dax Pre Prod](https://sprout-llama.glitch.me)
 
 ## 5. Token Store [4]
 Trading AMIS on Token.Store is as easy as doing it over forkdelta; the UI and UX despite no graphics suits AMIS.
@@ -137,9 +139,9 @@ See History for previous deployments.
 * [Waves: https://waves.com/market/AMIS_WAVES](https://waves.com/market/AMIS_WAVES)
 * market/OPENAMIS_BTS
 
-  ### Inactive AMIS ERC20 decentralized exchanges:
+  ### Discontinued AMIS ERC20 decentralized exchanges:
 
-  https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to decentrex.github.io
+  https://decentrex.com/#0x949bed886c739f1a3273629b3320db0c5024c719-ETH moved to [https://amisolution.github.io/decentrex](https://amisolution.github.io/decentrex)
   https://idex.market/eth/amis
   
 * [5] Whitepaper reference https://github.com/amisolution/ERC20-AMIS
