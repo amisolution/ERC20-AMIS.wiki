@@ -82,8 +82,15 @@ Trading AMIS on Token Jar is as easy as doing it over forkdelta or IDEX
 
 ## 11. Whitepaper [5]
 
-## 12. AMIS Arbitrage Exchange
-In dev
+## 12. AMIS Dex Exchange
+
+The AMIS DEX exchange is referenced in the following sites:
+
+- [Amis Dex on dappvolume.com](https://dappvolume.com/dapp/820/amisdex)
+- [Amis Dex on cryptoknowmics](https://www.cryptoknowmics.com/dapps/details/amisdex/260)
+- [Amis Dex on Stateofthedapps](https://www.stateofthedapps.com/dapps/amisdex)
+- [Amis Dex on DappRadar](https://dappradar.com/app/1001/amisdex)
+- [Amis Dex on App.co](https://app.co/app/amisdex)
 
 ## 13. Change History log
 
