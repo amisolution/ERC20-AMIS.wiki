@@ -91,6 +91,8 @@ The AMIS DEX exchange is referenced in the following sites:
 - [Amis Dex on Stateofthedapps](https://www.stateofthedapps.com/dapps/amisdex)
 - [Amis Dex on DappRadar](https://dappradar.com/app/1001/amisdex)
 - [Amis Dex on App.co](https://app.co/app/amisdex)
+- [Amis Dex on DappReview](https://dapp.review/dapp/1211)
+- [Amis Dex on DappFight](https://dappfight.com/dapp/amisdex)
 
 ## 13. Change History log
 
