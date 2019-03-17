@@ -42,17 +42,17 @@ List of cross trading pairs supported by AMIS contract on Mainnet and tested on 
 
 ### 4.1 Amis Ether Delta Dex Experimental Developments
 
-- [Allows cross pair trading https://amis-deltadex.github.io/etherdelta/](https://amis-deltadex.github.io/etherdelta/)
-- [https://amisdex.github.io/index/](https://amisdex.github.io/index/)
-- [https://delta-dex.github.io/deltadex/](https://delta-dex.github.io/deltadex/)
-- [https://amis-delta.github.io/amisdelta/site/](https://amis-delta.github.io/amisdelta/site/)
-- [https://amisolution.github.io/dubiex/ui](https://amisolution.github.io/dubiex/ui/)
-- [https://amisolution.github.io/amisdeltadex/](https://amisolution.github.io/amisdeltadex/)
-- [amisdex https://amis-erc20.github.io/amisdex/](https://amis-erc20.github.io/amisdex/)
-- [smartdex 0x relay](https://amis-erc20.github.io/smartdex/)
-- [0x relay with KYC/AML](https://amis-erc20.github.io/ERC20-Exchange-based-on-0x/public/)
-- [0x relay dex](https://amis-erc20.github.io/dex/)
-- [Ether Dex cross pair trading exchange on testnet https://ether-dex.github.io/edx/?network=testnet/](https://ether-dex.github.io/edx/?network=testnet/)
+- [Allows cross pair trading https://amis-deltadex.github.io/etherdelta/](https://amis-deltadex.github.io/etherdelta/?utm_source=AmiSolution)
+- [https://amisdex.github.io/index/](https://amisdex.github.io/index/?utm_source=AmiSolution)
+- [https://delta-dex.github.io/deltadex/](https://delta-dex.github.io/deltadex/?utm_source=AmiSolution)
+- [https://amis-delta.github.io/amisdelta/site/](https://amis-delta.github.io/amisdelta/site/?utm_source=AmiSolution)
+- [https://amisolution.github.io/dubiex/ui](https://amisolution.github.io/dubiex/ui/?utm_source=AmiSolution)
+- [https://amisolution.github.io/amisdeltadex/](https://amisolution.github.io/amisdeltadex/?utm_source=AmiSolution)
+- [amisdex https://amis-erc20.github.io/amisdex/](https://amis-erc20.github.io/amisdex/?utm_source=AmiSolution)
+- [smartdex 0x relay](https://amis-erc20.github.io/smartdex/?utm_source=AmiSolution)
+- [0x relay with KYC/AML](https://amis-erc20.github.io/ERC20-Exchange-based-on-0x/public/?utm_source=AmiSolution)
+- [0x relay dex](https://amis-erc20.github.io/dex/?utm_source=AmiSolution)
+- [Ether Dex cross pair trading exchange on testnet https://ether-dex.github.io/edx/?network=testnet/](https://ether-dex.github.io/edx/?network=testnet/?utm_source=AmiSolution)
 - [Amis-Delta-Dax Dev](https://amis-delta-dax.glitch.me)
 - [Amis-Delta-Dax Pre Prod](https://sprout-llama.glitch.me)
 
@@ -66,7 +66,7 @@ Trading AMIS on Dubiex is as easy as doing it over forkdelta or IDEX; same opera
 
 ## 7. Bamboorelay [4]
 Trading AMIS on 0x relay Bamboorelay is as easy as doing it over DDEX; same operational principles applied
-=> [https://bamboorelay.com/trade/AMIS-WETH](https://bamboorelay.com/trade/AMIS-WETH)
+=> [https://bamboorelay.com/trade/AMIS-WETH](https://bamboorelay.com/trade/AMIS-WETH?utm_source=AmiSolution)
 
 ## 8. Instex [4]
 Trading AMIS on Instex is as easy as doing it over forkdelta or IDEX; same operational principles applied
@@ -86,13 +86,15 @@ Trading AMIS on Token Jar is as easy as doing it over forkdelta or IDEX
 
 The AMIS DEX exchange is referenced in the following sites:
 
-- [Amis Dex on dappvolume.com](https://dappvolume.com/dapp/820/amisdex)
-- [Amis Dex on cryptoknowmics](https://www.cryptoknowmics.com/dapps/details/amisdex/260)
-- [Amis Dex on Stateofthedapps](https://www.stateofthedapps.com/dapps/amisdex)
-- [Amis Dex on DappRadar](https://dappradar.com/app/1001/amisdex)
-- [Amis Dex on App.co](https://app.co/app/amisdex)
-- [Amis Dex on DappReview](https://dapp.review/dapp/1211)
-- [Amis Dex on DappFight](https://dappfight.com/dapp/amisdex)
+- [Amis Dex dappvolume.com](https://dappvolume.com/dapp/820/amisdex?utm_source=AmiSolution)
+- [Amis Dex cryptoknowmics](https://www.cryptoknowmics.com/dapps/details/amisdex/260?utm_source=AmiSolution)
+- [Amis Dex on Stateofthedapps](https://www.stateofthedapps.com/dapps/amisdex?utm_source=AmiSolution)
+- [Amis Dex on DappRadar](https://dappradar.com/app/1001/amisdex?utm_source=AmiSolution)
+- [Amis Dex on App.co](https://app.co/app/amisdex?utm_source=AmiSolution)
+- [Amis Dex on DappReview](https://dapp.review/dapp/1211?utm_source=AmiSolution)
+- [Amis Dex on DappFight](https://dappfight.com/dapp/amisdex?utm_source=AmiSolution)
+- [Amis Dex on DappSpy](http://www.dappspy.com/rankingDetails/eth/exchanges/1001?utm_source=AmiSolution)
+- [Amis Dex on RatingDapp](https://ratingdapp.net/dapps/eth/1220/AMIS-DEX?utm_source=AmiSolution)
 
 ## 13. Change History log
 
